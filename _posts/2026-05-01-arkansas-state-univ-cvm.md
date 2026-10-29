@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "2026美国新增兽医学院-Arkansas State University's College of Veterinary Medicine"
-date: 2026-05-01
+date: 2026-05-01a
 include_mathjax: false
 ---
 
